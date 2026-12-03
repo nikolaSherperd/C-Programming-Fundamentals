@@ -1,4 +1,4 @@
-# 🚀 C Programming Learning Journey
+#  C Programming Learning Journey
 
 ![Language](https://img.shields.io/badge/language-C99%2FANSI%20C-blue)
 ![Editor](https://img.shields.io/badge/editor-Vim-green)
@@ -8,11 +8,11 @@ Welcome to my repository documenting my progression in the C programming languag
 
 All code in this repository is written and edited using **Vim**.
 
-## 📚 Curriculum & Structure
+##  Curriculum & Structure
 
 The repository is organized logically by topic, progressing from syntax basics to memory management and file I/O.
 
-### 📂 Directory Overview
+###  Directory Overview
 ```text
 .
 ├── 01_basics/                       # "Hello World", compilation steps, basic syntax
