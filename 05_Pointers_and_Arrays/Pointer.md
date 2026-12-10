@@ -1,6 +1,6 @@
 # Pointers
 
-A pointer is a computational object that stores the memory address of another object
+A pointer is a computational object that stores the memory address of another object.
 
 Consider:
 
@@ -11,7 +11,7 @@ int *ptr = &number;
 
 breaking it down we have;
 
-# First Decleratio:
+# First Decleration:
 
 ```c
 int number = 7;
