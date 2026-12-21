@@ -25,4 +25,4 @@ This creates an interger object called `number` and initialises it to `7`.
 int *ptr = &number;
 ```
 
-This create a pointer called `ptr`
+This create a pointer called `ptr`.
