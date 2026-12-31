@@ -1,4 +1,4 @@
-#  C Programming.
+#  C Programming Fundamentals.
 
 ![Language](https://img.shields.io/badge/language-C99%2FANSI%20C-blue)
 ![Editor](https://img.shields.io/badge/editor-Vim-green)
